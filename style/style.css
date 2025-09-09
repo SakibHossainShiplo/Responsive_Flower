@@ -1,0 +1,109 @@
+.nav_content {
+  display: flex;
+  align-items: center;
+  max-width: 1140px;
+  justify-content: space-between;
+  margin: auto;
+}
+.nav_content img {
+  height: 70px;
+}
+.nav_content ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.nav_list {
+  display: flex;
+  gap: 20px;
+}
+.banear_content {
+  display: flex;
+  max-width: 1140px;
+  margin: auto;
+  height: 550px;
+}
+.banear_content img {
+  margin-top: 200px;
+}
+.banear_title {
+  margin-top: 200px;
+  max-width: 550px;
+}
+.banear_title h1 {
+  font-size: 62px;
+  font-weight: 700;
+}
+.banear_title span {
+  color: #e95a08;
+}
+/* **************************************Our_Plants_section ************************************/
+.Our_Plants_card {
+  max-width: 1140px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.Our_Plants_title {
+  text-align: center;
+  max-width: 550px;
+  margin: auto;
+  padding-top: 70px;
+}
+.card_title {
+  text-align: center;
+}
+.Our_Plants_title h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+}
+.Our_Plants_title span {
+  color: #e95a08;
+}
+.Our_Plants_title p {
+  font-size: 18px;
+  font-weight: 400;
+}
+.card_btn {
+  text-align: center;
+  border: 1px solid orangered;
+  background-color: orangered;
+  padding: 20px;
+  width: 228px;
+}
+.card_btn a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+@media screen and (max-width: 540px) {
+  .nav_content ul {
+    visibility: hidden;
+  }
+  .nav_list p {
+    justify-content: end;
+    display: flex;
+    gap: 10px;
+  }
+  .banear_title {
+    margin-top: 10px;
+    max-width: 100%s;
+  }
+  .banear_content img {
+    margin-top: 20px;
+  }
+  .banear_content {
+    flex-direction: column;
+  }
+  .Our_Plants_card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .Our_Plants_title {
+    padding-top: 220px;
+  }
+}
