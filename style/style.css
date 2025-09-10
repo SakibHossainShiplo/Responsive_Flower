@@ -79,6 +79,110 @@
   font-size: 20px;
   font-weight: 500;
 }
+
+/* ****************************Flower_dis_section **********************/
+.Flower_dis_section {
+  padding: 130px 0px;
+}
+.Flower_dis_content {
+  display: flex;
+  max-width: 1140px;
+  margin: auto;
+  gap: 50px;
+}
+.flower-store-img {
+  position: relative;
+}
+.trusted-badge-img {
+  position: absolute;
+  height: 150px;
+  margin-left: -100px;
+  margin-top: -70px;
+}
+.flower-dis h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-left: 10px;
+}
+.flower-dis li {
+  font-size: 22px;
+  font-weight: 400;
+  padding-bottom: 30px;
+}
+/********************************** Latest_Deals_section *******************************************/
+.Latest_Deals_img {
+  display: flex;
+  max-width: 1140px;
+  margin: auto;
+}
+
+.img_single_one {
+  background-image: url(../assets/deal-ana.png);
+  background-position: center;
+  background-size: cover;
+  height: 200px;
+  width: 400px;
+  text-align: center;
+  align-items: center;
+  margin-bottom: 18px;
+  margin-top: -22px;
+  border-radius: 20px;
+  font-size: 20px;
+  color: white;
+}
+.img_single_tow {
+  background-image: url(../assets/deal-bloom.png);
+  background-position: center;
+  background-size: cover;
+  height: 200px;
+  width: 400px;
+  text-align: center;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  border-radius: 20px;
+  color: white;
+}
+.img_tow {
+  background-image: url(../assets/deal-zabo.png);
+  background-position: center;
+  background-size: cover;
+  height: 420px;
+  width: 100%;
+  text-align: center;
+  align-items: center;
+  margin-left: 20px;
+  border-radius: 20px;
+  font-size: 20px;
+  color: white;
+}
+.img_tow h1 {
+  padding-top: 160px;
+}
+.img_tow a {
+  color: white;
+}
+.img_single_one h1 {
+  padding-top: 65px;
+}
+.img_single_one a {
+  color: white;
+}
+.img_single_tow h1 {
+  padding-top: 65px;
+}
+.img_single_tow a {
+  color: white;
+}
+.Latest_Deals_title {
+  text-align: center;
+  max-width: 540px;
+  margin: auto;
+}
+.Latest_Deals_title h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
 @media screen and (max-width: 540px) {
   .nav_content ul {
     visibility: hidden;
@@ -104,6 +208,49 @@
     gap: 20px;
   }
   .Our_Plants_title {
+    text-align: center;
+    max-width: 550px;
+    margin: auto;
+    padding-top: 70px;
+    padding-left: 130px;
+  }
+  .Our_Plants_title {
     padding-top: 220px;
+  }
+  .Flower_dis_content {
+    flex-direction: column;
+    width: 100%;
+  }
+  .trusted-badge-img {
+    visibility: hidden;
+  }
+  .flower-dis {
+  }
+  .Flower_dis_section {
+    padding: 5px;
+  }
+  .Latest_Deals_img {
+    flex-direction: column;
+    padding: 70px;
+  }
+  .img_tow {
+    background-image: url(../assets/deal-zabo.png);
+    background-position: center;
+    background-size: cover;
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    align-items: center;
+    margin-left: 0px;
+    border-radius: 20px;
+    font-size: 20px;
+    color: white;
+  }
+  .img_tow h1 {
+    padding-top: 60px;
+  }
+  .Latest_Deals_title {
+    text-align: center;
+    margin-left: 80px;
   }
 }
